@@ -113,9 +113,8 @@ docker-compose up -d
 
 ### 5. 접속
 - Frontend: http://localhost:8080
-- API 문서: Swagger (준비 중)
 - 배포 버전: https://grapefield-2.kro.kr/
-
+- API 문서: https://grapefield-2.kro.kr/swagger-ui/index.html
 ---
 
 ## 📊 프로젝트 구조
