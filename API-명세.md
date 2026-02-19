@@ -1,4 +1,4 @@
-# API 명세
+
 > 라이브 문서: https://grapefield-2.kro.kr/swagger-ui/index.html
 
 엔드포인트 상세 스펙은 Swagger에서 확인 가능합니다.
