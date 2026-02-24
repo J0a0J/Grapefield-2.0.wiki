@@ -8,6 +8,7 @@
 
 **운영**
 - [시스템 아키텍처](시스템-아키텍처)
+- [ERD](https://github.com/J0a0J/Grapefield-2.0/wiki/ERD)
 - [API 명세](API-명세)
 
 ---
